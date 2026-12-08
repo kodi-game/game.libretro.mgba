@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.mgba\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-07 11:07+0000\n"
+"PO-Revision-Date: 2026-12-08 12:39+0000\n"
 "Last-Translator: Massimo Pissarello <mapi68@gmail.com>\n"
 "Language-Team: Italian <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-mgba/it_it/>\n"
 "Language: it_it\n"
@@ -27,39 +27,39 @@ msgstr "mGBA punta a essere più veloce e più accurato di molti emulatori Game 
 
 msgctxt "#30001"
 msgid "Game Boy Model (Restart)"
-msgstr "Modello Game Boy (richiede riavvio)"
+msgstr "Modello Game Boy (riavvio richiesto)"
 
 msgctxt "#30002"
 msgid "Use BIOS File if Found (Restart)"
-msgstr "Usa il File BIOS se Presente (richiede riavvio)"
+msgstr "Usa il file BIOS se presente (riavvio richiesto)"
 
 msgctxt "#30003"
 msgid "Skip BIOS Intro (Restart)"
-msgstr "Salta Intro BIOS (richiede riavvio)"
+msgstr "Salta Intro BIOS (riavvio richiesto)"
 
 msgctxt "#30004"
 msgid "Default Game Boy Palette"
-msgstr "Tavolozza Game Boy Predefinita"
+msgstr "Tavolozza Game Boy predefinita"
 
 msgctxt "#30005"
 msgid "Hardware Preset Game Boy Palettes (Restart)"
-msgstr "Tavolozze Game Boy preimpostate hardware (richiede riavvio)"
+msgstr "Tavolozze Game Boy preimpostate hardware (riavvio richiesto)"
 
 msgctxt "#30006"
 msgid "Use Super Game Boy Borders (Restart)"
-msgstr "Utilizza i Bordi Super Game Boy (richiede riavvio)"
+msgstr "Utilizza i bordi Super Game Boy (riavvio richiesto)"
 
 msgctxt "#30011"
 msgid "Allow Opposing Directional Input"
-msgstr "Permetti Input Direzionali Opposti"
+msgstr "Consenti input direzionali opposti"
 
 msgctxt "#30012"
 msgid "Solar Sensor Level"
-msgstr "Livello Sensore Solare"
+msgstr "Livello sensore solare"
 
 msgctxt "#30013"
 msgid "Game Boy Player Rumble (Restart)"
-msgstr "Vibrazione Game Boy Player (Riavvio)"
+msgstr "Vibrazione Game Boy Player (riavvio)"
 
 msgctxt "#30014"
 msgid "Idle Loop Removal"
@@ -67,7 +67,7 @@ msgstr "Rimozione Idle Loop"
 
 msgctxt "#30015"
 msgid "Frameskip"
-msgstr "Salta Frame"
+msgstr "Salto fotogrammi"
 
 msgctxt "#30018"
 msgid "System"
@@ -79,19 +79,19 @@ msgstr "Configura i parametri di selezione hardware base / BIOS."
 
 msgctxt "#30020"
 msgid "Runs loaded content with a specific Game Boy model. 'Autodetect' will select the most appropriate model for the current game."
-msgstr "Esegue il contenuto caricato con un modello specifico di Game Boy. 'Rivela Automaticamente' selezionerà il modello più appropriato per il gioco attuale."
+msgstr "Esegue il contenuto caricato con un modello specifico di Game Boy. 'Rivela automaticamente' selezionerà il modello più appropriato per il gioco attuale."
 
 msgctxt "#30021"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory."
-msgstr "Usa il BIOS/bootloader ufficiale per hardware emulato, se presente nella cartella di sistema di RetroArch."
+msgstr "Usa il BIOS/bootloader ufficiale per l'hardware emulato, se presente nella cartella di sistema di RetroArch. Mostra la sequenza/animazione di avvio specifica della console, quindi esegue il contenuto caricato."
 
 msgctxt "#30022"
 msgid "enabled"
-msgstr "si"
+msgstr "abilitato"
 
 msgctxt "#30023"
 msgid "disabled"
-msgstr ""
+msgstr "disabilitato"
 
 msgctxt "#30024"
 msgid "When using an official BIOS/bootloader, skip the start-up logo animation. This setting is ignored when 'Use BIOS File if Found' is disabled."
@@ -99,7 +99,7 @@ msgstr "Salta il filmato del logo di avvio se si usa un BIOS/bootloader ufficial
 
 msgctxt "#30025"
 msgid "Video"
-msgstr ""
+msgstr "Video"
 
 msgctxt "#30026"
 msgid "Configure DMG palette / SGB borders."
@@ -111,23 +111,23 @@ msgstr "Seleziona quale tavolozza è utilizzata per i giochi Game Boy che non so
 
 msgctxt "#30028"
 msgid "Use the palettes for Game Boy games that have presets on the Game Boy Color or Super Game Boy."
-msgstr ""
+msgstr "Usa le palette per i giochi Game Boy che hanno preset sul Game Boy Color o sul Super Game Boy."
 
 msgctxt "#30029"
 msgid "Default Game Boy preset"
-msgstr ""
+msgstr "Preset Game Boy predefinito"
 
 msgctxt "#30030"
 msgid "Game Boy Color presets only"
-msgstr ""
+msgstr "Solo preset Game Boy Color"
 
 msgctxt "#30031"
 msgid "Super Game Boy presets only"
-msgstr ""
+msgstr "Solo preset Super Game Boy"
 
 msgctxt "#30032"
 msgid "Any available presets"
-msgstr ""
+msgstr "Qualsiasi preset disponibile"
 
 msgctxt "#30033"
 msgid "Display Super Game Boy borders when running Super Game Boy enhanced games."
@@ -135,7 +135,7 @@ msgstr "Visualizza i bordi del Super Game Boy quando apri un gioco potenziato da
 
 msgctxt "#30034"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30035"
 msgid "Configure audio filtering."
@@ -143,7 +143,7 @@ msgstr "Configura il filtro audio."
 
 msgctxt "#30036"
 msgid "Low Pass Filter"
-msgstr "Filtro Passaggio-basso"
+msgstr "Filtro passa-basso"
 
 msgctxt "#30037"
 msgid "Enables a low pass audio filter to reduce the 'harshness' of generated audio."
@@ -151,7 +151,7 @@ msgstr "Abilita un filtro audio passaggio-basso per ridurre la 'durezza' dell'au
 
 msgctxt "#30038"
 msgid "Filter Level"
-msgstr "Livello Filtro"
+msgstr "Livello filtro"
 
 msgctxt "#30039"
 msgid "Specifies the cut-off frequency of the low pass audio filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
@@ -159,7 +159,7 @@ msgstr "Specifica la frequenza di cut-off del filtro audio passa-basso. Un valor
 
 msgctxt "#30040"
 msgid "5%"
-msgstr ""
+msgstr "5%"
 
 msgctxt "#30041"
 msgid "10%"
@@ -167,75 +167,75 @@ msgstr "10%"
 
 msgctxt "#30042"
 msgid "15%"
-msgstr ""
+msgstr "15%"
 
 msgctxt "#30043"
 msgid "20%"
-msgstr ""
+msgstr "20%"
 
 msgctxt "#30044"
 msgid "25%"
-msgstr ""
+msgstr "25%"
 
 msgctxt "#30045"
 msgid "30%"
-msgstr ""
+msgstr "30%"
 
 msgctxt "#30046"
 msgid "35%"
-msgstr ""
+msgstr "35%"
 
 msgctxt "#30047"
 msgid "40%"
-msgstr ""
+msgstr "40%"
 
 msgctxt "#30048"
 msgid "45%"
-msgstr ""
+msgstr "45%"
 
 msgctxt "#30049"
 msgid "50%"
-msgstr ""
+msgstr "50%"
 
 msgctxt "#30050"
 msgid "55%"
-msgstr ""
+msgstr "55%"
 
 msgctxt "#30051"
 msgid "60%"
-msgstr ""
+msgstr "60%"
 
 msgctxt "#30052"
 msgid "65%"
-msgstr ""
+msgstr "65%"
 
 msgctxt "#30053"
 msgid "70%"
-msgstr ""
+msgstr "70%"
 
 msgctxt "#30054"
 msgid "75%"
-msgstr ""
+msgstr "75%"
 
 msgctxt "#30055"
 msgid "80%"
-msgstr ""
+msgstr "80%"
 
 msgctxt "#30056"
 msgid "85%"
-msgstr ""
+msgstr "85%"
 
 msgctxt "#30057"
 msgid "90%"
-msgstr ""
+msgstr "90%"
 
 msgctxt "#30058"
 msgid "95%"
-msgstr ""
+msgstr "95%"
 
 msgctxt "#30059"
 msgid "Input & Auxiliary Devices"
-msgstr "Dispositivi Di Ingresso E Ausiliari"
+msgstr "Dispositivi di ingresso e ausiliari"
 
 msgctxt "#30060"
 msgid "Configure controller / sensor input and controller rumble settings."
@@ -243,7 +243,7 @@ msgstr "Configurare le impostazioni del controller / sensore di ingresso e della
 
 msgctxt "#30061"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Attivando questa funzionalità ti permette di premere / alternare velocemente / tenere premuti entrambe le direzioni destra e sinistra (oppure su e giù) allo stesso momento. Potrebbe causare dei glitch di movimento."
+msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
 
 msgctxt "#30062"
 msgid "Sets ambient sunlight intensity. Can be used by games that included a solar sensor in their cartridges, e.g: the Boktai series."
@@ -255,47 +255,47 @@ msgstr "Usa sensore dispositivo se disponibile"
 
 msgctxt "#30064"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#30065"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30066"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30067"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30068"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30069"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30070"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30071"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30072"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30073"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30074"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30075"
 msgid "Enabling this will allow compatible games with the Game Boy Player boot logo to make the controller rumble. Due to how Nintendo decided this feature should work, it may cause glitches such as flickering or lag in some of these games."
@@ -307,7 +307,7 @@ msgstr "Prestazioni"
 
 msgctxt "#30077"
 msgid "Configure idle loop removal / frameskipping parameters."
-msgstr "Configura i parametri di rimozione del ciclo inattivo / frameskipping."
+msgstr "Configura i parametri di rimozione del ciclo inattivo / salto fotogrammi."
 
 msgctxt "#30078"
 msgid "Reduce system load by optimizing so-called 'idle-loops' - sections in the code where nothing happens, but the CPU runs at full speed (like a car revving in neutral). Improves performance, and should be enabled on low-end hardware."
