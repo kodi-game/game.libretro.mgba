@@ -27,19 +27,19 @@ msgstr "mGBA punta a essere più veloce e più accurato di molti emulatori Game 
 
 msgctxt "#30001"
 msgid "Game Boy Model (Restart)"
-msgstr "Modello Game Boy (riavvio richiesto)"
+msgstr "Modello Game Boy (richiede riavvio)"
 
 msgctxt "#30002"
 msgid "Use BIOS File if Found (Restart)"
-msgstr "Usa il file BIOS se presente (riavvio richiesto)"
+msgstr "Usa il File BIOS se Presente (richiede riavvio)"
 
 msgctxt "#30003"
 msgid "Skip BIOS Intro (Restart)"
-msgstr "Salta Intro BIOS (riavvio richiesto)"
+msgstr "Salta Intro BIOS (richiede riavvio)"
 
 msgctxt "#30004"
 msgid "Default Game Boy Palette"
-msgstr "Tavolozza Game Boy predefinita"
+msgstr "Tavolozza Game Boy Predefinita"
 
 msgctxt "#30005"
 msgid "Hardware Preset Game Boy Palettes (Restart)"
@@ -47,19 +47,19 @@ msgstr "Tavolozze Game Boy preimpostate hardware (riavvio richiesto)"
 
 msgctxt "#30006"
 msgid "Use Super Game Boy Borders (Restart)"
-msgstr "Utilizza i bordi Super Game Boy (riavvio richiesto)"
+msgstr "Utilizza i Bordi Super Game Boy (richiede riavvio)"
 
 msgctxt "#30011"
 msgid "Allow Opposing Directional Input"
-msgstr "Consenti input direzionali opposti"
+msgstr "Permetti Input Direzionali Opposti"
 
 msgctxt "#30012"
 msgid "Solar Sensor Level"
-msgstr "Livello sensore solare"
+msgstr "Livello Sensore Solare"
 
 msgctxt "#30013"
 msgid "Game Boy Player Rumble (Restart)"
-msgstr "Vibrazione Game Boy Player (riavvio)"
+msgstr "Vibrazione Game Boy Player (Riavvio)"
 
 msgctxt "#30014"
 msgid "Idle Loop Removal"
@@ -67,7 +67,7 @@ msgstr "Rimozione Idle Loop"
 
 msgctxt "#30015"
 msgid "Frameskip"
-msgstr "Salto fotogrammi"
+msgstr "Salta Frame"
 
 msgctxt "#30018"
 msgid "System"
@@ -79,15 +79,15 @@ msgstr "Configura i parametri di selezione hardware base / BIOS."
 
 msgctxt "#30020"
 msgid "Runs loaded content with a specific Game Boy model. 'Autodetect' will select the most appropriate model for the current game."
-msgstr "Esegue il contenuto caricato con un modello specifico di Game Boy. 'Rivela automaticamente' selezionerà il modello più appropriato per il gioco attuale."
+msgstr "Esegue il contenuto caricato con un modello specifico di Game Boy. 'Rivela Automaticamente' selezionerà il modello più appropriato per il gioco attuale."
 
 msgctxt "#30021"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory."
-msgstr "Usa il BIOS/bootloader ufficiale per l'hardware emulato, se presente nella cartella di sistema di RetroArch. Mostra la sequenza/animazione di avvio specifica della console, quindi esegue il contenuto caricato."
+msgstr "Usa il BIOS/bootloader ufficiale per hardware emulato, se presente nella cartella di sistema di RetroArch."
 
 msgctxt "#30022"
 msgid "enabled"
-msgstr "abilitato"
+msgstr "si"
 
 msgctxt "#30023"
 msgid "disabled"
@@ -143,7 +143,7 @@ msgstr "Configura il filtro audio."
 
 msgctxt "#30036"
 msgid "Low Pass Filter"
-msgstr "Filtro passa-basso"
+msgstr "Filtro Passaggio-basso"
 
 msgctxt "#30037"
 msgid "Enables a low pass audio filter to reduce the 'harshness' of generated audio."
@@ -151,7 +151,7 @@ msgstr "Abilita un filtro audio passaggio-basso per ridurre la 'durezza' dell'au
 
 msgctxt "#30038"
 msgid "Filter Level"
-msgstr "Livello filtro"
+msgstr "Livello Filtro"
 
 msgctxt "#30039"
 msgid "Specifies the cut-off frequency of the low pass audio filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
@@ -235,7 +235,7 @@ msgstr "95%"
 
 msgctxt "#30059"
 msgid "Input & Auxiliary Devices"
-msgstr "Dispositivi di ingresso e ausiliari"
+msgstr "Dispositivi Di Ingresso E Ausiliari"
 
 msgctxt "#30060"
 msgid "Configure controller / sensor input and controller rumble settings."
@@ -243,7 +243,7 @@ msgstr "Configurare le impostazioni del controller / sensore di ingresso e della
 
 msgctxt "#30061"
 msgid "Enabling this will allow pressing / quickly alternating / holding both left and right (or up and down) directions at the same time. This may cause movement-based glitches."
-msgstr "Abilitando questa opzione sarà possibile premere / alternare rapidamente / tenere premute contemporaneamente entrambe le direzioni sinistra e destra (o su e giù). Questo può causare glitch legati al movimento."
+msgstr "Attivando questa funzionalità ti permette di premere / alternare velocemente / tenere premuti entrambe le direzioni destra e sinistra (oppure su e giù) allo stesso momento. Potrebbe causare dei glitch di movimento."
 
 msgctxt "#30062"
 msgid "Sets ambient sunlight intensity. Can be used by games that included a solar sensor in their cartridges, e.g: the Boktai series."
@@ -307,7 +307,7 @@ msgstr "Prestazioni"
 
 msgctxt "#30077"
 msgid "Configure idle loop removal / frameskipping parameters."
-msgstr "Configura i parametri di rimozione del ciclo inattivo / salto fotogrammi."
+msgstr "Configura i parametri di rimozione del ciclo inattivo / frameskipping."
 
 msgctxt "#30078"
 msgid "Reduce system load by optimizing so-called 'idle-loops' - sections in the code where nothing happens, but the CPU runs at full speed (like a car revving in neutral). Improves performance, and should be enabled on low-end hardware."

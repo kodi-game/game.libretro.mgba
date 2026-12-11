@@ -6,7 +6,7 @@ mGBA aims to be faster and more accurate than many existing Game Boy Advance emu
 
 ### License
 
-MPLv2.0
+MPL-2.0
 
 ### Icon
 
