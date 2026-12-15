@@ -28,6 +28,7 @@
 			<screenshot>resources/screenshot-03.jpg</screenshot>
 		</assets>
 		<summary lang="en_GB">Nintendo - Game Boy Advance (mGBA)</summary>
+		<description lang="ca_ES">mGBA pretén ser més ràpid i més precís que molts emuladors de Game Boy Advance existents, a més d&apos;afegir funcions que no tenen altres emuladors.</description>
 		<description lang="cs_CZ">mGBA si klade za cíl být rychlejší a přesnější než mnoho stávajících emulátorů Game Boy Advance a zároveň přidávat funkce, které jiným emulátorům chybí.</description>
 		<description lang="da_DK">mGBA sigter mod at være hurtigere og mere præcis end mange eksisterende Game Boy Advance-emulatorer, samt tilføje funktioner, som andre emulatorer mangler.</description>
 		<description lang="de_DE">mGBA soll schneller und genauer sein als viele bestehende „Game Boy Advance“-Emulatoren und bietet darüber hinaus Funktionen, die anderen Emulatoren fehlen.</description>
