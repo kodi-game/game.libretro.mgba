@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.mgba\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-16 21:22+0000\n"
+"PO-Revision-Date: 2026-12-18 18:02+0000\n"
 "Last-Translator: Alfonso Cachero <alfonso.cachero@gmail.com>\n"
 "Language-Team: Spanish (Spain) <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-mgba/es_es/>\n"
 "Language: es_es\n"
@@ -27,19 +27,19 @@ msgstr "mGBA pretende ser más rápido y preciso que muchos de los emuladores de
 
 msgctxt "#30001"
 msgid "Game Boy Model (Restart)"
-msgstr "Modelo de Game Boy (es necesario reiniciar)"
+msgstr "Modelo de Game Boy (Reiniciar)"
 
 msgctxt "#30002"
 msgid "Use BIOS File if Found (Restart)"
-msgstr "Utilizar BIOS en caso de encontrarla (es necesario reiniciar)"
+msgstr "Usar Archivo de BIOS si se Encuentra (Reiniciar)"
 
 msgctxt "#30003"
 msgid "Skip BIOS Intro (Restart)"
-msgstr "Omitir introducción de la BIOS (es necesario reiniciar)"
+msgstr "Omitir Intro de la BIOS (Reiniciar)"
 
 msgctxt "#30004"
 msgid "Default Game Boy Palette"
-msgstr "Paleta predeterminada de Game Boy"
+msgstr "Paleta de Game Boy por Defecto"
 
 msgctxt "#30005"
 msgid "Hardware Preset Game Boy Palettes (Restart)"
@@ -47,27 +47,27 @@ msgstr "Paletas de Game Boy Preconfiguradas por Hardware (Reiniciar)"
 
 msgctxt "#30006"
 msgid "Use Super Game Boy Borders (Restart)"
-msgstr "Utilizar bordes de Super Game Boy (es necesario reiniciar)"
+msgstr "Usar Bordes de Super Game Boy (Reiniciar)"
 
 msgctxt "#30011"
 msgid "Allow Opposing Directional Input"
-msgstr "Permitir entradas direccionales opuestas"
+msgstr "Permitir Entrada Direccional Opuesta"
 
 msgctxt "#30012"
 msgid "Solar Sensor Level"
-msgstr "Nivel del sensor solar"
+msgstr "Nivel del Sensor Solar"
 
 msgctxt "#30013"
 msgid "Game Boy Player Rumble (Restart)"
-msgstr "Vibración de Game Boy Player (es necesario reiniciar)"
+msgstr "Vibración de Game Boy Player (Reiniciar)"
 
 msgctxt "#30014"
 msgid "Idle Loop Removal"
-msgstr "Eliminar bucle de inactividad"
+msgstr "Eliminación del Bucle de Inactividad"
 
 msgctxt "#30015"
 msgid "Frameskip"
-msgstr "Omisión de fotogramas"
+msgstr "Salto de Fotogramas"
 
 msgctxt "#30018"
 msgid "System"
@@ -75,27 +75,27 @@ msgstr "Sistema"
 
 msgctxt "#30019"
 msgid "Configure base hardware selection / BIOS parameters."
-msgstr "Cambia los ajustes de selección del hardware base y de la BIOS."
+msgstr "Configura la selección del hardware base / los parámetros de la BIOS."
 
 msgctxt "#30020"
 msgid "Runs loaded content with a specific Game Boy model. 'Autodetect' will select the most appropriate model for the current game."
-msgstr "Ejecuta el contenido cargado utilizando un modelo de Game Boy específico. La opción «Detección automática» seleccionará el modelo más adecuado para cada juego."
+msgstr "Ejecuta el contenido cargado con un modelo de Game Boy concreto. 'Detección automática' selecciona el modelo más adecuado para el juego actual."
 
 msgctxt "#30021"
 msgid "Use official BIOS/bootloader for emulated hardware, if present in RetroArch's system directory."
-msgstr "Si se encuentran en el directorio de sistema de RetroArch, se utilizarán los archivos de la BIOS y el cargador de arranque oficiales para emular el hardware."
+msgstr "Usa la BIOS/cargador de arranque oficial para el hardware emulado, si está en el directorio system de RetroArch."
 
 msgctxt "#30022"
 msgid "enabled"
-msgstr "Sí"
+msgstr "activado"
 
 msgctxt "#30023"
 msgid "disabled"
-msgstr "No"
+msgstr "desactivado"
 
 msgctxt "#30024"
 msgid "When using an official BIOS/bootloader, skip the start-up logo animation. This setting is ignored when 'Use BIOS File if Found' is disabled."
-msgstr "Al utilizar una BIOS y un cargador de arranque oficiales, omitirá la animación del logotipo al arrancar. Esta opción será ignorada si «Utilizar BIOS en caso de encontrarla» está desactivada."
+msgstr "Al usar una BIOS/cargador de arranque oficial, omite la animación del logotipo de inicio. Este ajuste se ignora si 'Usar Archivo de BIOS si se Encuentra' está desactivado."
 
 msgctxt "#30025"
 msgid "Video"
@@ -103,7 +103,7 @@ msgstr "Vídeo"
 
 msgctxt "#30026"
 msgid "Configure DMG palette / SGB borders."
-msgstr "Cambia la paleta de los modelos DMG, los bordes de SGB, la corrección de color y los efectos «ghosting» (fantasma) de la pantalla LCD."
+msgstr "Configura la paleta DMG / los bordes SGB."
 
 msgctxt "#30027"
 msgid "Selects which palette is used for Game Boy games that are not Game Boy Color or Super Game Boy compatible, or if the model is forced to Game Boy."
@@ -111,23 +111,23 @@ msgstr "Selecciona la paleta que se utilizará con aquellos juegos de Game Boy q
 
 msgctxt "#30028"
 msgid "Use the palettes for Game Boy games that have presets on the Game Boy Color or Super Game Boy."
-msgstr ""
+msgstr "Usa las paletas para los juegos de Game Boy que tienen ajustes preestablecidos en Game Boy Color o Super Game Boy."
 
 msgctxt "#30029"
 msgid "Default Game Boy preset"
-msgstr ""
+msgstr "Ajuste preestablecido de Game Boy por defecto"
 
 msgctxt "#30030"
 msgid "Game Boy Color presets only"
-msgstr ""
+msgstr "Solo ajustes preestablecidos de Game Boy Color"
 
 msgctxt "#30031"
 msgid "Super Game Boy presets only"
-msgstr ""
+msgstr "Solo ajustes preestablecidos de Super Game Boy"
 
 msgctxt "#30032"
 msgid "Any available presets"
-msgstr ""
+msgstr "Cualquier ajuste preestablecido disponible"
 
 msgctxt "#30033"
 msgid "Display Super Game Boy borders when running Super Game Boy enhanced games."
@@ -135,7 +135,7 @@ msgstr "Muestra los bordes de Super Game Boy al ejecutar juegos compatibles con 
 
 msgctxt "#30034"
 msgid "Audio"
-msgstr ""
+msgstr "Audio"
 
 msgctxt "#30035"
 msgid "Configure audio filtering."
@@ -143,23 +143,23 @@ msgstr "Cambia los filtros de audio."
 
 msgctxt "#30036"
 msgid "Low Pass Filter"
-msgstr "Filtro de paso bajo"
+msgstr "Filtro Paso Bajo"
 
 msgctxt "#30037"
 msgid "Enables a low pass audio filter to reduce the 'harshness' of generated audio."
-msgstr "Activa un filtro de paso bajo para reducir la estridencia del audio generado."
+msgstr "Activa un filtro de audio paso bajo para reducir la 'estridencia' del audio generado."
 
 msgctxt "#30038"
 msgid "Filter Level"
-msgstr "Nivel del filtro"
+msgstr "Nivel del Filtro"
 
 msgctxt "#30039"
 msgid "Specifies the cut-off frequency of the low pass audio filter. A higher value increases the perceived 'strength' of the filter, since a wider range of the high frequency spectrum is attenuated."
-msgstr "Especifica el corte de frecuencias en el filtro de paso bajo de audio. Un valor elevado aumentará la fuerza percibida del filtro, ya que se atenuará un rango mayor del espectro de frecuencias altas."
+msgstr "Indica la frecuencia de corte del filtro de audio paso bajo. Un valor más alto aumenta la 'intensidad' percibida del filtro, ya que se atenúa un rango más amplio del espectro de altas frecuencias."
 
 msgctxt "#30040"
 msgid "5%"
-msgstr "5 %"
+msgstr "5%"
 
 msgctxt "#30041"
 msgid "10%"
@@ -167,75 +167,75 @@ msgstr "10%"
 
 msgctxt "#30042"
 msgid "15%"
-msgstr "15 %"
+msgstr "15%"
 
 msgctxt "#30043"
 msgid "20%"
-msgstr "20 %"
+msgstr "20%"
 
 msgctxt "#30044"
 msgid "25%"
-msgstr "25 %"
+msgstr "25%"
 
 msgctxt "#30045"
 msgid "30%"
-msgstr "30 %"
+msgstr "30%"
 
 msgctxt "#30046"
 msgid "35%"
-msgstr "35 %"
+msgstr "35%"
 
 msgctxt "#30047"
 msgid "40%"
-msgstr "40 %"
+msgstr "40%"
 
 msgctxt "#30048"
 msgid "45%"
-msgstr "45 %"
+msgstr "45%"
 
 msgctxt "#30049"
 msgid "50%"
-msgstr "50 %"
+msgstr "50%"
 
 msgctxt "#30050"
 msgid "55%"
-msgstr "55 %"
+msgstr "55%"
 
 msgctxt "#30051"
 msgid "60%"
-msgstr "60 %"
+msgstr "60%"
 
 msgctxt "#30052"
 msgid "65%"
-msgstr "65 %"
+msgstr "65%"
 
 msgctxt "#30053"
 msgid "70%"
-msgstr "70 %"
+msgstr "70%"
 
 msgctxt "#30054"
 msgid "75%"
-msgstr "75 %"
+msgstr "75%"
 
 msgctxt "#30055"
 msgid "80%"
-msgstr "80 %"
+msgstr "80%"
 
 msgctxt "#30056"
 msgid "85%"
-msgstr "85 %"
+msgstr "85%"
 
 msgctxt "#30057"
 msgid "90%"
-msgstr "90 %"
+msgstr "90%"
 
 msgctxt "#30058"
 msgid "95%"
-msgstr "95 %"
+msgstr "95%"
 
 msgctxt "#30059"
 msgid "Input & Auxiliary Devices"
-msgstr "Entrada y dispositivos auxiliares"
+msgstr "Entrada y Dispositivos Auxiliares"
 
 msgctxt "#30060"
 msgid "Configure controller / sensor input and controller rumble settings."
@@ -251,51 +251,51 @@ msgstr "Ajusta la intensidad de la luz solar ambiental. Para juegos que contení
 
 msgctxt "#30063"
 msgid "Use device sensor if available"
-msgstr "Utilizar dispositivo sensor si está disponible"
+msgstr "Usar el sensor del dispositivo si está disponible"
 
 msgctxt "#30064"
 msgid "0"
-msgstr ""
+msgstr "0"
 
 msgctxt "#30065"
 msgid "1"
-msgstr ""
+msgstr "1"
 
 msgctxt "#30066"
 msgid "2"
-msgstr ""
+msgstr "2"
 
 msgctxt "#30067"
 msgid "3"
-msgstr ""
+msgstr "3"
 
 msgctxt "#30068"
 msgid "4"
-msgstr ""
+msgstr "4"
 
 msgctxt "#30069"
 msgid "5"
-msgstr ""
+msgstr "5"
 
 msgctxt "#30070"
 msgid "6"
-msgstr ""
+msgstr "6"
 
 msgctxt "#30071"
 msgid "7"
-msgstr ""
+msgstr "7"
 
 msgctxt "#30072"
 msgid "8"
-msgstr ""
+msgstr "8"
 
 msgctxt "#30073"
 msgid "9"
-msgstr ""
+msgstr "9"
 
 msgctxt "#30074"
 msgid "10"
-msgstr ""
+msgstr "10"
 
 msgctxt "#30075"
 msgid "Enabling this will allow compatible games with the Game Boy Player boot logo to make the controller rumble. Due to how Nintendo decided this feature should work, it may cause glitches such as flickering or lag in some of these games."
@@ -311,11 +311,11 @@ msgstr "Cambia los ajustes de los bucles de inactividad y de la omisión de foto
 
 msgctxt "#30078"
 msgid "Reduce system load by optimizing so-called 'idle-loops' - sections in the code where nothing happens, but the CPU runs at full speed (like a car revving in neutral). Improves performance, and should be enabled on low-end hardware."
-msgstr "Minimiza la carga del sistema optimizando los llamados bucles de inactividad: secciones de código en las que no ocurre nada, pero la CPU se ejecuta a máxima velocidad (como cuando un vehículo es revolucionado sin tener la marcha puesta). Mejora el rendimiento y debería activarse en hardware de bajas prestaciones."
+msgstr "Reduce la carga del sistema optimizando los llamados 'bucles de inactividad' (idle-loops): secciones del código en las que no ocurre nada, pero la CPU funciona a máxima velocidad (como un coche acelerando en punto muerto). Mejora el rendimiento y debería activarse en hardware de gama baja."
 
 msgctxt "#30079"
 msgid "Skip frames to improve performance at the expense of visual smoothness. The value set here is the number of frames omitted after a frame is rendered - i.e. '0' = 60fps, '1' = 30fps, '2' = 15fps, etc."
-msgstr "Omite fotogramas para no saturar el búfer de audio (chasquidos en el sonido). Mejora el rendimiento a costa de perder fluidez visual. «Selección automática» omite fotogramas según lo aconseje el front-end. «Selección automática (umbral)» utiliza el valor configurado en Umbral de omisión de fotogramas (%). «Intervalos fijos» utiliza el ajuste Intervalo de omisión de fotogramas."
+msgstr "Omite fotogramas para mejorar el rendimiento a costa de la fluidez visual. El valor indicado aquí es el número de fotogramas que se omiten después de renderizar uno - es decir, '0' = 60fps, '1' = 30fps, '2' = 15fps, etc."
 
 #~ msgctxt "#30007"
 #~ msgid "Color Correction"
