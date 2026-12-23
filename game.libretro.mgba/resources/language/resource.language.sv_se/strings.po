@@ -7,7 +7,7 @@ msgstr ""
 "Project-Id-Version: game.libretro.mgba\n"
 "Report-Msgid-Bugs-To: translations@kodi.tv\n"
 "POT-Creation-Date: 2017-02-04 09:56i\n"
-"PO-Revision-Date: 2026-12-23 05:32+0000\n"
+"PO-Revision-Date: 2026-12-23 05:39+0000\n"
 "Last-Translator: Daniel Nylander <daniel@danielnylander.se>\n"
 "Language-Team: Swedish <https://kodi.weblate.cloud/projects/kodi-add-ons-game/game-libretro-mgba/sv_se/>\n"
 "Language: sv_se\n"
@@ -43,7 +43,7 @@ msgstr "Standardpalett för Game Boy"
 
 msgctxt "#30005"
 msgid "Hardware Preset Game Boy Palettes (Restart)"
-msgstr "Förinställda Game Boy-paletter för maskinvaran (kräver omstart)"
+msgstr "Förinställda paletter för Game Boy-maskinvara (kräver omstart)"
 
 msgctxt "#30006"
 msgid "Use Super Game Boy Borders (Restart)"
@@ -63,7 +63,7 @@ msgstr "Vibration för Game Boy Player (kräver omstart)"
 
 msgctxt "#30014"
 msgid "Idle Loop Removal"
-msgstr "Optimering av tomgångsslingor"
+msgstr "Borttagning av tomgångsslingor"
 
 msgctxt "#30015"
 msgid "Frameskip"
@@ -87,11 +87,11 @@ msgstr "Använd den officiella BIOS-filen eller startprogrammet för den emulera
 
 msgctxt "#30022"
 msgid "enabled"
-msgstr "Aktiverat"
+msgstr "Aktiverad"
 
 msgctxt "#30023"
 msgid "disabled"
-msgstr "Inaktiverat"
+msgstr "Inaktiverad"
 
 msgctxt "#30024"
 msgid "When using an official BIOS/bootloader, skip the start-up logo animation. This setting is ignored when 'Use BIOS File if Found' is disabled."
@@ -307,7 +307,7 @@ msgstr "Prestanda"
 
 msgctxt "#30077"
 msgid "Configure idle loop removal / frameskipping parameters."
-msgstr "Konfigurera borttagning av tomgångsslingor och inställningar för bildrutehoppning."
+msgstr "Konfigurera borttagning av tomgångsslingor och inställningar för att hoppa över bildrutor."
 
 msgctxt "#30078"
 msgid "Reduce system load by optimizing so-called 'idle-loops' - sections in the code where nothing happens, but the CPU runs at full speed (like a car revving in neutral). Improves performance, and should be enabled on low-end hardware."
